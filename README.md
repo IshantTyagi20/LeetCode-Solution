@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0088-merge-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0704-binary-search) |
 | [1470-shuffle-the-array](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/1470-shuffle-the-array) |
 | [1672-richest-customer-wealth](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/1672-richest-customer-wealth) |
