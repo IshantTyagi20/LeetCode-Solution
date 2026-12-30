@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0704-binary-search](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0704-binary-search) |
 | [1470-shuffle-the-array](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/1470-shuffle-the-array) |
+| [1672-richest-customer-wealth](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/1672-richest-customer-wealth) |
 ## Sorting
 |  |
 | ------- |
@@ -95,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/0013-roman-to-integer) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/IshantTyagi20/LeetCode-Solution/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
